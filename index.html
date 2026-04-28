@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tank Battalion</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="game-container">
+        <canvas id="gameCanvas" width="520" height="520"></canvas>
+        <div id="ui-layer">
+          <div id="start-screen" class="screen">
+            <h1>TANK BATTALION</h1>
+            <button id="start-btn">START GAME</button>
+          </div>
+          <div id="game-over-screen" class="screen hidden">
+            <h1>GAME OVER</h1>
+            <button id="restart-btn">TRY AGAIN</button>
+          </div>
+          <div id="victory-screen" class="screen hidden">
+            <h1>VICTORY!</h1>
+            <button id="next-level-btn">PLAY AGAIN</button>
+          </div>
+        </div>
+      </div>
+      <div id="controls-hint">
+        <p>Controls: <b>W A S D</b> or <b>Arrow Keys</b> to move, <b>SPACE</b> to shoot.</p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
